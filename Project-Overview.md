@@ -9,6 +9,8 @@
 ## text feature extraction
 - use nltk to extract unigrams, bigrams, trigrams (all sorted by frequency), and part-of-speech tags (POS tags)
 - originally was going to extract typed dependency triples (use MaltParser), and name entity tagger, but they took too long to extract the features. So, I decided to drop these two features. 
+- the features extracted are in `/public/tkhunkhe/MemeCaptcha/text-features-extracted/`
+- The top text and bottom text are separated, I haven't yet combined the image url in to each file, but the image url is basically in the first column of the corresponding file `???????????_top_features_reduced.tsv`.
 ## Constructing Models
 ### List of Models
 - modified img2txt to work with memes and output meme captions
