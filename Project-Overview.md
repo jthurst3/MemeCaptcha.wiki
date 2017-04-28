@@ -14,6 +14,7 @@
 ## Constructing Models
 ### List of Models
 - modified img2txt to work with memes and output meme captions
+    - 5min video abuot inception model: <https://www.youtube.com/watch?v=QfNvhPx5Px8>
 - memes -> CNN -> LSTM -> meme captions
 - image captions (+text features)  -> LSTM -> meme captions
 ### Modeling (tensorflow)
