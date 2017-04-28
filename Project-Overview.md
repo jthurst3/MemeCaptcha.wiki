@@ -10,4 +10,4 @@
 ### List of Models
 - modified img2txt to work with memes and output meme captions
 - memes -> CNN -> LSTM -> meme captions
-- image captions (+text features)  -> LSTM -> mem captions
+- image captions (+text features)  -> LSTM -> meme captions
