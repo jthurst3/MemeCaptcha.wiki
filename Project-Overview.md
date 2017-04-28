@@ -14,3 +14,7 @@
 - modified img2txt to work with memes and output meme captions
 - memes -> CNN -> LSTM -> meme captions
 - image captions (+text features)  -> LSTM -> meme captions
+### Modeling (tensorflow)
+- the input data is in `/public/jthurst3/MemeCaptcha/tensorflow_input_data/`
+-- `train.json` and `val.json` (validation)
+- ignore `train-?????-of-00256`, the ????? represents the filesize. This is for tracking the file size. 
