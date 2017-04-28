@@ -1,6 +1,9 @@
 ## Collecting Data
 - used scrapy (I think) to scrape memes and captions from memegenerator
 - managed to scrape 16409155 memes (I counted this from the .tsv files)
+- uses 22349 images
+- split data into 2/3 training and 1/3 validation (so that the images are disjoint between the sets)
+- restrict each image to have at most 5 meme captions. By default, take the 5 ones with the most upvotes, breaking ties arbitrarily.
 ## visual feature extraction
 - used img2txt to extract regular captions to describe memes 
 ## text feature extraction
