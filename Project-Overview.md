@@ -16,7 +16,10 @@
 - modified img2txt to work with memes and output meme captions
     - 5min video abuot inception model: <https://www.youtube.com/watch?v=QfNvhPx5Px8>
 - memes -> CNN -> LSTM -> meme captions
+    - modify the inception v3 model of im2txt
 - image captions (+text features)  -> LSTM -> meme captions
+    - for LSTM -> meme captions, use seq2seq model from tensorflow
+    - <https://github.com/tensorflow/models/tree/master/tutorials/rnn/translate>
 ### Modeling (tensorflow)
 - the input data is in `/public/jthurst3/MemeCaptcha/tensorflow_input_data/`
 -- `train.json` and `val.json` (validation)
