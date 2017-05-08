@@ -8,6 +8,8 @@
 
 ![CNN_LSTM:batch loss](https://github.com/jthurst3/MemeCaptcha/blob/master/models_cnn_lstm/tensorboard_plots/cnn_lstm_batch_loss.png)
 
+![CNN_LSTM:perplexity](https://github.com/jthurst3/MemeCaptcha/blob/master/models_cnn_lstm/tensorboard_plots/cnn_lstm_perplexity.png)
+
 ![CNN_LSTM:caption length](https://github.com/jthurst3/MemeCaptcha/blob/master/models_cnn_lstm/tensorboard_plots/cnn_lstm_caption_length.png)
 
 - im2txt run 1
