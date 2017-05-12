@@ -20,6 +20,14 @@
 - image captions (+text features)  -> LSTM -> meme captions
     - for LSTM -> meme captions, use seq2seq model from tensorflow
     - <https://github.com/tensorflow/models/tree/master/tutorials/rnn/translate>
+### Data Preprocesssing
+- generate word_counts.txt file and TFRecords
+    - open `im2txt/im2txt/data_scripts/process_meme_json.sh`
+    - set MIN_WORD_COUNT
+        - ex: MIN_WORD_COUNT=4
+    - `cd im2txt/im2txt/data_scripts/`
+    - run `./process_meme_json.sh <path_to_outputfolder>`
+        - ex:`./process_meme_json.sh public/jthurst3/MemeCaptcha/tensorflow_input_data_min_wc_4`
 ### Modeling (tensorflow)
 - the input data is in `/public/jthurst3/MemeCaptcha/tensorflow_input_data/`
 -- `train.json` and `val.json` (validation)
